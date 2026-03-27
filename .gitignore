@@ -1,0 +1,7 @@
+*.zip
+*.pt
+*.jpeg
+*.png
+*.jpg
+venv/
+.DS_Store

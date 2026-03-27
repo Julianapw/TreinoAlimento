@@ -1,0 +1,25 @@
+names:
+  0: beans
+  1: beef
+  2: beet
+  3: cabbage
+  4: carrot
+  5: cassava
+  6: chicken
+  7: corn
+  8: dataset
+  9: egg
+  10: farofa
+  11: fries
+  12: mashed
+  13: mayo(potato salad)
+  14: milanesesteak
+  15: noodles
+  16: pastaredsauce
+  17: pumpkin
+  18: rice
+  19: salad
+  20: tomato
+path: /Users/julianapradoferreira/Downloads/TreinoAlimento/datasets/brazilian_food
+train: train/images
+val: val/images
